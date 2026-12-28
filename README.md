@@ -38,3 +38,11 @@ Urmează pașii din `DEPLOY.md`. Pentru Railway este obligatoriu un volum persis
 - OpenStreetMap — orientare cartografică.
 
 Imaginile externe existente sunt provizorii; verifică drepturile de utilizare înainte de lansarea publică. Datele despre personalități și patrimoniu trebuie completate cu bibliografie și documente primare acolo unde este posibil.
+
+
+## Interfață v1.5
+- Bara superioară neagră eliminată.
+- Coordonatele geografice mutate deasupra siglei R.
+- Meniul principal mărit și evidențiat vizual.
+- Elementul „Planifică vizita” redesenat într-o culoare de accent.
+- Elementul de navigare al paginii/secțiunii curente este subliniat.
