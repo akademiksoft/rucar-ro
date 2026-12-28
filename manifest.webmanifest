@@ -1,0 +1,16 @@
+{
+  "name": "Rucăr.ro – Portal comunitar independent",
+  "short_name": "Rucăr.ro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f0e8",
+  "theme_color": "#17251f",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

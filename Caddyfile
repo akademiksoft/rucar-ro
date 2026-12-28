@@ -1,0 +1,1 @@
+# Static fallback only. Railway deployment uses the Node.js Dockerfile for the online contribution API.
