@@ -40,9 +40,13 @@ Urmează pașii din `DEPLOY.md`. Pentru Railway este obligatoriu un volum persis
 Imaginile externe existente sunt provizorii; verifică drepturile de utilizare înainte de lansarea publică. Datele despre personalități și patrimoniu trebuie completate cu bibliografie și documente primare acolo unde este posibil.
 
 
-## Interfață v1.5
-- Bara superioară neagră eliminată.
-- Coordonatele geografice mutate deasupra siglei R.
-- Meniul principal mărit și evidențiat vizual.
-- Elementul „Planifică vizita” redesenat într-o culoare de accent.
-- Elementul de navigare al paginii/secțiunii curente este subliniat.
+## Interfață v1.6
+- Meniul principal reorganizat în două categorii: Descoperă și Comunitate.
+- «Planifică vizita» este acum doar un link tipografic de accent, fără fundal sau contur.
+- Submeniurile grupează paginile după scop și au indicator pentru pagina activă.
+
+
+## Interfață v1.7
+- Grup nou «Turism local»: Ghid local, Cazare și Masă.
+- Cazare și Masă sunt două intrări separate, legate de secțiunile corespunzătoare din director.
+- «Descoperă» păstrează prezentarea, geografia, istoria, monografia și obiectivele turistice.
